@@ -22,5 +22,5 @@ Python, Pandas, NumPy, Matplotlib, Seaborn, scikit-learn, Jupyter Notebook
 - The Yeo-Johnson transform reduced SALES skewness from 1.16 to about 0.
 
 ## Files
-- `auto_sales_eda.ipynb` – analysis notebook
+- `Auto_Sales_EDA.ipynb` – analysis notebook
 - `Auto_Sales.csv` – dataset
